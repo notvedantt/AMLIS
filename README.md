@@ -54,7 +54,7 @@ amlis/
 ├── knowledge/okf/            # curated OKF Markdown bundles
 ├── tests/{unit,integration,leakage}/
 ├── infra/   data/   docs/{adr,guides,model_cards}/
-└── .github/                  # CI, CODEOWNERS, PR and issue templates
+└── .github/                  # CI, PR and issue templates
 ```
 
 ## Branching Model & Workflow
@@ -80,7 +80,7 @@ AMLIS uses a two-tier release workflow ([ADR-0001](docs/adr/0001-branching-and-t
 1. Switch to `develop` and pull latest: `git switch develop && git pull`
 2. Create your task branch: `git switch -c <branch-name>`
 3. Build, test, and run checks: `.\check.ps1` (or `make check`)
-4. Open PR into **`develop`** (requires 1 approval + green CI)
+4. Open PR into **`develop`** (requires green CI)
 5. Squash-merge and delete your task branch
 
 ---
@@ -189,6 +189,6 @@ Full details, points, and exit criteria are tracked in [docs/TASKS.md](docs/TASK
 ---
 
 ## Read next
-1. `CONTRIBUTING.md`: branches, commits, PR and review rules
+1. `CONTRIBUTING.md`: branches, commits, and PR rules
 2. `docs/TIERS.md`: what each tier must deliver before the next starts
 3. `docs/TASKS.md`: detailed task definitions and point distributions

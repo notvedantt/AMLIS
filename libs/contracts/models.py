@@ -1,7 +1,7 @@
 """Published, versioned contracts between services (see docs/guides/contracts.md).
 
 All models are frozen and reject unknown fields. Changing a field is a breaking
-change: bump CONTRACT_VERSION and get both Vedant and Aditya to approve.
+change: bump CONTRACT_VERSION and update all consumers in the same PR.
 """
 
 from __future__ import annotations

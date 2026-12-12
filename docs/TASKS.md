@@ -8,7 +8,7 @@ Points: Easy = 1, Medium = 2, Hard = 3. Vedant and Aditya carry the Medium/Hard 
 | Aditya | 22 | 53 |
 | Rushikesh | 20 | 20 |
 
-Branch for each task: `feat/<ID>-<slug>` (or `docs/` for documents). Reviewer is the service's second reviewer in CODEOWNERS.
+Branch for each task: `feat/<ID>-<slug>` (or `docs/` for documents).
 
 Notes: GPU-heavy work (sequence model, RL training, System 1 fine-tuning) sits with Vedant. Tier 3 can overlap Tier 2 after T2.1. Build basic versions of the Tier 5 gates early so every later tier runs behind them.
 
