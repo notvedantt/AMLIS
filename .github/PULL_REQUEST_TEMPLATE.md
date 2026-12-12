@@ -8,7 +8,7 @@ Task ID: T_._   Tier: _   Service: _
 - [ ] No service imports another service's internals
 - [ ] No secrets, data files or model weights committed
 - [ ] Docs/ADR updated if a design decision changed
-- [ ] If a contract changed: CONTRACT_VERSION bumped and both Vedant and Aditya approved
+- [ ] If a contract changed: CONTRACT_VERSION bumped
 
 ## How it was tested
 ## Screenshots / logs (optional)
